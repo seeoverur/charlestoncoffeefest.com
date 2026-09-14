@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charleston Coffee Fest | History, Past Events & Charleston Coffee Culture</title>
+  <meta name="description" content="An independent guide to the history of Charleston Coffee Fest in Charleston, SC, including past events, competitions, winners, venues, and what happened to the festival.">
+  <meta name="keywords" content="Charleston Coffee Fest, Charleston coffee festival, Charleston SC coffee, Charleston coffee events, coffee competitions Charleston, latte art Charleston">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --navy:#0d2a3d;
+      --navy-2:#173e56;
+      --coral:#ff7468;
+      --cream:#fbf7f1;
+      --ink:#17212b;
+      --muted:#66727d;
+    }
+
+    html{scroll-behavior:smooth;}
+    body{
+      color:var(--ink);
+      background:#fff;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .navbar{
+      background:rgba(13,42,61,.98);
+    }
+
+    .navbar-brand{
+      font-family:Georgia, "Times New Roman", serif;
+      letter-spacing:.04em;
+      font-weight:700;
+    }
+
+    .hero{
+      min-height:680px;
+      background:
+        linear-gradient(rgba(4,23,34,.70), rgba(4,23,34,.78)),
+        url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;
+      color:#fff;
+      display:flex;
+      align-items:center;
+      position:relative;
+    }
+
+    .hero h1{
+      font-family:Georgia, "Times New Roman", serif;
+      font-size:clamp(3rem,7vw,7rem);
+      line-height:.92;
+      letter-spacing:.01em;
+    }
+
+    .hero .eyebrow{
+      color:#ffd2cd;
+      text-transform:uppercase;
+      letter-spacing:.2em;
+      font-weight:700;
+    }
+
+    .hero-card{
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.25);
+      backdrop-filter:blur(4px);
+    }
+
+    .section-kicker{
+      color:var(--coral);
+      text-transform:uppercase;
+      letter-spacing:.14em;
+      font-size:.8rem;
+      font-weight:800;
+    }
+
+    .display-serif,
+    h2,h3{
+      font-family:Georgia, "Times New Roman", serif;
+    }
+
+    .intro-band{
+      background:var(--cream);
+    }
+
+    .navy-section{
+      background:var(--navy);
+      color:white;
+    }
+
+    .navy-section .text-secondary{
+      color:#c6d0d7!important;
+    }
+
+    .coral-band{
+      background:var(--coral);
+      color:white;
+    }
+
+    .timeline{
+      position:relative;
+      padding-left:2rem;
+    }
+
+    .timeline::before{
+      content:"";
+      position:absolute;
+      left:.45rem;
+      top:.4rem;
+      bottom:.4rem;
+      width:2px;
+      background:#d7dee3;
+    }
+
+    .timeline-item{
+      position:relative;
+      padding:0 0 2rem 1.5rem;
+    }
+
+    .timeline-item::before{
+      content:"";
+      position:absolute;
+      left:-1.95rem;
+      top:.35rem;
+      width:14px;
+      height:14px;
+      border-radius:50%;
+      background:var(--coral);
+      box-shadow:0 0 0 5px #ffe5e2;
+    }
+
+    .photo-strip{
+      min-height:420px;
+      background:
+        linear-gradient(rgba(9,35,51,.25),rgba(9,35,51,.55)),
+        url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=85") center/cover no-repeat;
+    }
+
+    .feature-card{
+      border:0;
+      border-radius:0;
+      box-shadow:0 12px 35px rgba(18,38,52,.08);
+      height:100%;
+    }
+
+    .feature-icon{
+      width:58px;
+      height:58px;
+      border-radius:50%;
+      background:#ffe5e2;
+      color:var(--coral);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:1.45rem;
+      font-weight:800;
+    }
+
+    .winner-card{
+      border-left:5px solid var(--coral);
+      background:#fff;
+    }
+
+    .status-card{
+      border:1px solid #e5e9ed;
+      background:#fff;
+      box-shadow:0 16px 45px rgba(18,38,52,.08);
+    }
+
+    .source-list a{
+      word-break:break-word;
+    }
+
+    footer{
+      background:#071b28;
+      color:#dce5ea;
+    }
+
+    .badge-soft{
+      background:#ffe9e6;
+      color:#b73c34;
+      border:1px solid #ffd0ca;
+    }
+
+    .btn-coral{
+      background:var(--coral);
+      border-color:var(--coral);
+      color:#fff;
+    }
+
+    .btn-coral:hover{
+      background:#eb655a;
+      border-color:#eb655a;
+      color:#fff;
+    }
+
+    .sticky-note{
+      border-left:4px solid var(--coral);
+      background:#fff8f7;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">CHARLESTON COFFEE FEST</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#history">History</a></li>
+        <li class="nav-item"><a class="nav-link" href="#competitions">Competitions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#winners">Winners</a></li>
+        <li class="nav-item"><a class="nav-link" href="#status">Current Status</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container py-5">
+    <div class="row align-items-end g-5">
+      <div class="col-lg-8">
+        <div class="eyebrow mb-3">Charleston, South Carolina</div>
+        <h1 class="mb-4">A Look Back at Charleston Coffee Fest</h1>
+        <p class="lead fs-4 col-xl-10">
+          An independent guide to the festival that helped celebrate Charleston's growing specialty coffee culture,
+          bringing roasters, baristas, brunch vendors, makers and coffee fans together.
+        </p>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <a href="#history" class="btn btn-coral btn-lg">Explore the History</a>
+          <a href="#status" class="btn btn-outline-light btn-lg">Festival Status</a>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="hero-card p-4">
+          <div class="small text-uppercase fw-bold mb-2">Historic event snapshot</div>
+          <div class="display-6 display-serif fw-bold">6th Annual</div>
+          <p class="mb-2">February 9, 2020</p>
+          <p class="mb-2">Lo-Fi Brewing, North Charleston</p>
+          <p class="mb-0">10:00 AM – 3:00 PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="intro-band py-5">
+  <div class="container py-4">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-10">
+        <div class="section-kicker mb-2">A Charleston Coffee Culture Archive</div>
+        <h2 class="display-5 mb-4">Coffee Tastings, Latte Art, Roasters, Brunch & Community</h2>
+        <p class="lead">
+          Charleston Coffee Fest was built around the idea that Charleston's food culture included a serious and growing
+          coffee scene. The event mixed public tastings with competitions, demonstrations, local food, artisans and
+          family-friendly activities.
+        </p>
+        <p class="mb-0 text-secondary">
+          This page is an independent historical guide and is not the official Charleston Coffee Fest website.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-4">
+      <div class="col-md-6 col-xl-3">
+        <div class="card feature-card p-4">
+          <div class="feature-icon mb-4">☕</div>
+          <h3 class="h4">Coffee Tastings</h3>
+          <p class="mb-0 text-secondary">A chance to sample coffees from regional roasters and compare roast styles, origins and brewing approaches.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-xl-3">
+        <div class="card feature-card p-4">
+          <div class="feature-icon mb-4">✦</div>
+          <h3 class="h4">Latte Art</h3>
+          <p class="mb-0 text-secondary">Baristas competed in latte-art rounds while festival guests watched technique, creativity and presentation up close.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-xl-3">
+        <div class="card feature-card p-4">
+          <div class="feature-icon mb-4">♨</div>
+          <h3 class="h4">Roaster Competition</h3>
+          <p class="mb-0 text-secondary">Participating coffee companies had opportunities to enter coffee competitions and compete for recognition.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-xl-3">
+        <div class="card feature-card p-4">
+          <div class="feature-icon mb-4">♪</div>
+          <h3 class="h4">More Than Coffee</h3>
+          <p class="mb-0 text-secondary">Past festival descriptions also promoted brunch vendors, artisans, entertainment, interactive exhibits and kids activities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="photo-strip d-flex align-items-end">
+  <div class="container pb-5 text-white">
+    <div class="row">
+      <div class="col-lg-7">
+        <div class="section-kicker text-white-50 mb-2">The Atmosphere</div>
+        <h2 class="display-5">Part tasting room, part competition floor, part Sunday gathering.</h2>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="history" class="py-5">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="section-kicker mb-2">Past Events</div>
+        <h2 class="display-5 mb-4">A festival that grew with Charleston's coffee scene</h2>
+        <p>
+          By 2020 the Charleston Coffee Fest was being promoted as its sixth annual edition, placing its beginnings in the
+          mid-2010s. Historic listings show the event evolved into a regional showcase with coffee companies from around
+          South Carolina and beyond.
+        </p>
+        <div class="sticky-note p-4 mt-4">
+          <strong>Historic name note:</strong> older references also use the name <em>Charleston Coffee Cup</em>.
+          A 2016 industry calendar listed the Charleston Coffee Cup at Memminger Auditorium.
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="badge badge-soft mb-2">Mid-2010s</span>
+            <h3 class="h4">Early festival years</h3>
+            <p class="text-secondary mb-0">
+              The event developed during Charleston's expansion of independent coffee shops, specialty roasters and
+              professional barista culture.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="badge badge-soft mb-2">2016</span>
+            <h3 class="h4">Charleston Coffee Cup at Memminger Auditorium</h3>
+            <p class="text-secondary mb-0">
+              An industry calendar from 2016 listed the Charleston Coffee Cup for November 13 at Memminger Auditorium in Charleston.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="badge badge-soft mb-2">2017 onward</span>
+            <h3 class="h4">People's Choice success for Buona Caffe</h3>
+            <p class="text-secondary mb-0">
+              Buona Caffe later reported that it won the People's Choice Award for Best Coffee every year at Charleston Coffee Fest beginning in 2017.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="badge badge-soft mb-2">2020</span>
+            <h3 class="h4">Sixth annual festival at Lo-Fi Brewing</h3>
+            <p class="text-secondary mb-0">
+              The February 9, 2020 edition ran from 10 AM to 3 PM at Lo-Fi Brewing and promoted regional roasters,
+              brunch vendors, latte art, coffee competitions, demonstrations, artisans and kids activities.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="badge badge-soft mb-2">2023</span>
+            <h3 class="h4">The organizers announce the end of the event</h3>
+            <p class="text-secondary mb-0">
+              In June 2023, the festival announced that it would no longer be hosted. Organizers thanked sponsors,
+              vendors and patrons and said they were open to another local producer taking over the event.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="competitions" class="navy-section py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="section-kicker mb-2">Competitions</div>
+        <h2 class="display-5">The competitive side of Charleston Coffee Fest</h2>
+        <p class="lead text-secondary">
+          The old festival format was not simply a public tasting event. Competitions gave roasters and working baristas
+          a reason to participate professionally as well.
+        </p>
+        <p class="text-secondary">
+          Historic festival materials describe a “Best Coffee” competition for participating roasters and a latte art
+          competition limited to a small field of baristas. The event also promoted coffee demonstrations and cupping-style activities.
+        </p>
+      </div>
+      <div class="col-lg-6">
+        <div class="bg-white text-dark p-4 p-md-5">
+          <h3>2020 Competition Snapshot</h3>
+          <hr>
+          <p><strong>Best Coffee:</strong> participating roasters could submit coffee for judging.</p>
+          <p><strong>Latte Art:</strong> historical materials described a 16-barista field with day-of registration.</p>
+          <p><strong>Festival experience:</strong> coffee tastings, demonstrations, interactive exhibits and local food.</p>
+          <p class="mb-0 text-secondary small">
+            Details varied by year, so this section reflects archived descriptions from the event's later years.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="winners" class="py-5">
+  <div class="container py-4">
+    <div class="row justify-content-between align-items-end mb-4">
+      <div class="col-lg-8">
+        <div class="section-kicker mb-2">Past Winners & Recognition</div>
+        <h2 class="display-5 mb-0">A verified piece of the winner history</h2>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="winner-card p-4 p-md-5 shadow-sm h-100">
+          <div class="small text-uppercase fw-bold text-secondary mb-2">People's Choice Award — Best Coffee</div>
+          <h3 class="display-6">Buona Caffe</h3>
+          <p class="lead">
+            Buona Caffe of Augusta, Georgia reported in 2020 that it had won the People's Choice Award for Best Coffee
+            at Charleston Coffee Fest every year since 2017.
+          </p>
+          <p class="mb-0 text-secondary">
+            That gives the festival a documented multi-year repeat winner even though a complete year-by-year archive
+            of every competition category is not readily available online.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="p-4 p-md-5 bg-light h-100">
+          <h3 class="h4">Why the winner list is selective</h3>
+          <p>
+            Many old event pages and social posts are no longer easily searchable. Rather than inventing names or
+            filling gaps, this independent page only lists winners that can be supported by surviving public sources.
+          </p>
+          <p class="mb-0">
+            If more archived results become available, this section can be expanded into a complete winners table by year.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="coral-band py-5">
+  <div class="container py-4">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-8">
+        <h2 class="display-5 mb-2">The 2020 Festival at Lo-Fi Brewing</h2>
+        <p class="lead mb-0">
+          The sixth annual Charleston Coffee Fest was held Sunday, February 9, 2020, from 10 AM to 3 PM in North Charleston.
+        </p>
+      </div>
+      <div class="col-lg-4 text-lg-end">
+        <span class="display-6 fw-bold">10 AM – 3 PM</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-lg-6">
+        <img class="img-fluid shadow-sm"
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=85"
+          alt="Coffee being prepared by a barista">
+      </div>
+      <div class="col-lg-6 d-flex align-items-center">
+        <div>
+          <div class="section-kicker mb-2">What visitors came for</div>
+          <h2 class="display-5">A Sunday built around coffee discovery</h2>
+          <p>
+            Archived event listings promoted roasters from around the state, brunch purveyors, latte art,
+            coffee cupping and competition activities, along with interactive exhibits.
+          </p>
+          <p>
+            The event was also promoted as family-friendly. In the 2020 listing, children 12 and under were admitted free.
+          </p>
+          <p class="mb-0">
+            In that sense, Charleston Coffee Fest sat somewhere between a local food festival, a specialty coffee trade gathering
+            and a casual community event.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="status" class="intro-band py-5">
+  <div class="container py-4">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="status-card p-4 p-md-5">
+          <div class="section-kicker mb-2">Current Status</div>
+          <h2 class="display-5">Charleston Coffee Fest is no longer an annual active event</h2>
+          <p class="lead">
+            The organizers announced in June 2023 that they would no longer host Charleston Coffee Fest.
+          </p>
+          <p>
+            The announcement thanked the sponsors, vendors and guests who supported the event over the years and said
+            the organizers were open to hearing from event producers interested in taking it over.
+          </p>
+          <p class="mb-0">
+            As of this page's 2026 update, no clearly announced revived Charleston Coffee Fest event was found in the sources reviewed.
+            The festival remains part of Charleston's recent specialty-coffee history.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-lg-7">
+        <div class="section-kicker mb-2">Legacy</div>
+        <h2 class="display-5">Why the festival still matters</h2>
+        <p>
+          Charleston's coffee scene continued to expand after the festival's later years, with independent cafes, roasters,
+          training programs and coffee-focused events keeping specialty coffee visible throughout the Lowcountry.
+        </p>
+        <p>
+          Charleston Coffee Fest helped create a public-facing gathering point for that culture. For a few hours, coffee drinkers
+          could meet roasters, compare cups, watch baristas compete and discover businesses that otherwise might have been spread
+          across Charleston and the Southeast.
+        </p>
+        <p class="mb-0">
+          This page preserves that story as a reference for visitors, coffee fans, former attendees and anyone researching
+          Charleston's modern food-and-drink culture.
+        </p>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="bg-light p-4">
+          <h3 class="h4">Independent page notice</h3>
+          <p class="mb-0">
+            This website is an independent informational page about Charleston Coffee Fest. It is not operated by,
+            sponsored by, or presented as the official former festival organization.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST COFFEE SHOPS IN CHARLESTON -->
+<section id="best-coffee-shops" class="py-5 bg-light">
+  <div class="container py-4">
+
+    <div class="row justify-content-center text-center mb-5">
+      <div class="col-lg-9">
+        <div class="section-kicker mb-2">Charleston Coffee Guide</div>
+        <h2 class="display-5 mb-3">5 Best Coffee Shops in Charleston</h2>
+
+        <p class="lead">
+          Charleston's coffee culture extends well beyond the festival.
+          From specialty roasters to neighborhood cafés, these are five
+          Charleston coffee shops worth adding to your list.
+        </p>
+
+        <p class="text-secondary mb-0">
+          Looking for coffee while exploring downtown, West Ashley or
+          Charleston's neighborhood streets? Start with these local favorites.
+        </p>
+      </div>
+    </div>
+
+
+    <div class="row g-4">
+
+      <!-- SWEET PALM -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card feature-card h-100 p-4">
+
+          <div class="feature-icon mb-4">☕</div>
+
+          <span class="badge badge-soft align-self-start mb-3">
+            King Street
+          </span>
+
+          <h3 class="h3">Sweet Palm Coffee</h3>
+
+          <p class="text-secondary">
+            Located in the heart of downtown Charleston, Sweet Palm Coffee
+            combines handcrafted coffee with a larger café menu. Visitors can
+            grab espresso drinks, signature lattes, matcha and tea along with
+            breakfast burritos, sandwiches, chicken Caesar wraps, pastries
+            and other café food.
+          </p>
+
+          <p>
+            Its King Street location makes Sweet Palm an easy coffee stop
+            for College of Charleston students, downtown workers, shoppers
+            and visitors exploring Charleston.
+          </p>
+
+          <p class="small mb-3">
+            <strong>471 King Street<br>
+            Charleston, SC 29403</strong>
+          </p>
+
+          <div class="mt-auto">
+            <a href="https://www.sweetpalmcoffee.com"
+               class="btn btn-coral"
+               target="_blank"
+               rel="noopener">
+              Visit Sweet Palm
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- SIGHTSEE -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card feature-card h-100 p-4">
+
+          <div class="feature-icon mb-4">☕</div>
+
+          <span class="badge badge-soft align-self-start mb-3">
+            Rutledge Avenue
+          </span>
+
+          <h3 class="h3">Sightsee Shop</h3>
+
+          <p class="text-secondary">
+            Sightsee is a small neighborhood coffee shop and retail space
+            near Hampton Park. The café has developed a reputation among
+            Charleston coffee fans for carefully prepared espresso drinks
+            and a relaxed neighborhood atmosphere.
+          </p>
+
+          <p>
+            The combination of specialty coffee and its curated shop makes
+            Sightsee a different experience from the larger downtown cafés.
+          </p>
+
+          <p class="small mt-auto mb-0">
+            <strong>698 Rutledge Avenue<br>
+            Charleston, SC 29403</strong>
+          </p>
+
+        </div>
+      </div>
+
+
+      <!-- SECOND STATE -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card feature-card h-100 p-4">
+
+          <div class="feature-icon mb-4">☕</div>
+
+          <span class="badge badge-soft align-self-start mb-3">
+            Beaufain Street
+          </span>
+
+          <h3 class="h3">Second State Coffee</h3>
+
+          <p class="text-secondary">
+            Second State Coffee has been part of Charleston's specialty
+            coffee scene since 2012. Its original downtown café focuses on
+            locally roasted coffee, espresso, pour overs, cold brew and
+            seasonal specialty drinks.
+          </p>
+
+          <p>
+            Coffee drinkers looking for a more traditional specialty-coffee
+            experience should make Second State one of their Charleston stops.
+          </p>
+
+          <p class="small mt-auto mb-0">
+            <strong>70.5 Beaufain Street<br>
+            Charleston, SC 29401</strong>
+          </p>
+
+        </div>
+      </div>
+
+
+      <!-- HARKEN -->
+      <div class="col-md-6 col-lg-6">
+        <div class="card feature-card h-100 p-4">
+
+          <div class="feature-icon mb-4">☕</div>
+
+          <span class="badge badge-soft align-self-start mb-3">
+            Queen Street
+          </span>
+
+          <h3 class="h3">Harken Cafe & Bakery</h3>
+
+          <p class="text-secondary">
+            Hidden away on Queen Street in Charleston's historic French
+            Quarter, Harken combines a coffee shop with a bakery and
+            neighborhood café. The cozy interior, espresso bar and baked
+            goods make it an excellent break from sightseeing downtown.
+          </p>
+
+          <p>
+            Harken is particularly worth considering if you want your coffee
+            stop to include pastries, biscuits or a light café meal.
+          </p>
+
+          <p class="small mt-auto mb-0">
+            <strong>62 Queen Street<br>
+            Charleston, SC 29401</strong>
+          </p>
+
+        </div>
+      </div>
+
+
+      <!-- HIGHFALUTIN -->
+      <div class="col-md-6 col-lg-6">
+        <div class="card feature-card h-100 p-4">
+
+          <div class="feature-icon mb-4">☕</div>
+
+          <span class="badge badge-soft align-self-start mb-3">
+            West Ashley
+          </span>
+
+          <h3 class="h3">Highfalutin Coffee Roasters</h3>
+
+          <p class="text-secondary">
+            Highfalutin Coffee Roasters gives coffee drinkers a reason to
+            venture outside the downtown peninsula. Located in West Ashley,
+            the café focuses heavily on the coffee itself with locally
+            roasted beans, espresso and carefully brewed specialty coffee.
+          </p>
+
+          <p>
+            For visitors interested in Charleston's roasting culture rather
+            than simply finding another downtown café, Highfalutin is a
+            worthwhile addition to the list.
+          </p>
+
+          <p class="small mt-auto mb-0">
+            <strong>27 Magnolia Road<br>
+            Charleston, SC 29407</strong>
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- BOTTOM TEXT -->
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-10">
+
+        <div class="sticky-note p-4">
+
+          <h3 class="h4">Exploring Charleston's Coffee Scene</h3>
+
+          <p class="mb-0">
+            Charleston's modern coffee scene stretches from King Street and
+            the historic peninsula into neighborhoods such as Cannonborough,
+            Hampton Park and West Ashley. These five shops provide a good
+            starting point for discovering different sides of Charleston
+            coffee culture — from creative café drinks and breakfast food to
+            carefully roasted specialty coffee.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="navy-section py-5">
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-lg-9">
+        <div class="section-kicker mb-2">Research References</div>
+        <h2 class="display-6 mb-4">Sources used for this independent history</h2>
+
+        <div class="source-list small">
+          <p>
+            Charleston Area Convention & Visitors Bureau — 2020 event listing and winter 2019/2020 media information:
+            <a class="link-light" href="https://www.charlestoncvb.com/" target="_blank" rel="noopener">charlestoncvb.com</a>
+          </p>
+          <p>
+            Charleston Grit — archived 2020 Charleston Coffee Fest listing:
+            <a class="link-light" href="https://charlestongrit.com/node/3287" target="_blank" rel="noopener">charlestongrit.com</a>
+          </p>
+          <p>
+            Augusta CEO — Buona Caffe's People's Choice Award history:
+            <a class="link-light" href="https://augustaceo.com/news/2020/03/buona-caffe-now-offering-mobile-ordering-curbside-pickup/" target="_blank" rel="noopener">augustaceo.com</a>
+          </p>
+          <p>
+            Charleston Daily — June 2023 report on the festival ending:
+            <a class="link-light" href="https://charlestondaily.net/charleston-coffee-fest-has-announced-it-is-ending-its-run-and-they-have-2k-coffee-mugs-for-the-taking/" target="_blank" rel="noopener">charlestondaily.net</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-4">
+  <div class="container d-md-flex justify-content-between align-items-center">
+    <div>CharlestonCoffeeFest.com — Independent Charleston coffee culture archive</div>
+    <div class="small mt-2 mt-md-0">Charleston, South Carolina</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
